@@ -1,6 +1,6 @@
 # Yubikey 4
 
-Using a YubiKey's Privilege and Identification Card (PIV) application.
+The YubiKey supports the NIST Personal Identity Verification (PIV) card interface 
 
 ## Java
 
@@ -31,17 +31,26 @@ Versions
 A YubiKey 4 holds 24 PIV [certificates slots](https://developers.yubico.com/PIV/Introduction/Certificate_slots.html). 
 Different slots have different PIN policies. Slot 9c is used for Digital Signatures (of documents, files, executables). Its PIN policy requires the user PIN for any private key (i.e. sign) operation to ensure cardholder participation.
 
+Slots can store RSA 1024, RSA 2048, or ECC secp256r1 keys.
+
+The maximum size of stored objects is 3049 bytes for current versions of the YubiKey 4 (2025 bytes for the YubiKey NEO).
+
 ## YibiKey 4
 
 Insert a brand new YubiKey 4. 
 
-A PIV-enabled YubiKey has a PIN, a PUK and a 24-byte 3DES Management Key.
-This means
+A PIV-enabled YubiKey has a PIN, a PUK and a 24-byte 3DES Management Key (in slot 9B).
+The default values are as follows
 
-- the management key (`--key`) is set to default of (`010203040506070801020304050607080102030405060708`)
+- the management key (`--key`) is `010203040506070801020304050607080102030405060708`
 - the PIN (`--pin`) is `123456`
 - the PUK is `12345678`
 
+The management key is required for operations that modify the state of the PIV application.
+
+
+	dd if=/dev/random bs=1 count=24 2>/dev/null | xxd -p
+	
 Ensure CCID mode is enabled
 
 	$ yubico-piv-tool -a list-readers
@@ -66,12 +75,32 @@ Import key and certificate (TODO change to slot 9c)
 	Successfully imported a new private key.
 	Successfully imported a new certificate.
 
-File pkcs11_java.cfg
+## PKCS#11
+
+YKCS11 is a PKCS#11 module for the YubiKey.
+
+OSX location: `$(brew --prefix yubico-piv-tool)/lib/libykcs11.a`
+
+Some [caveats](https://developers.yubico.com/yubico-piv-tool/YKCS11_release_notes.html)
+
+Also possible: OpenSC PKCS11
+
+File `pkcs11_java.cfg`
 
 	name = OpenSC-PKCS11
 	description = SunPKCS11 via OpenSC
 	library = /usr/local/lib/opensc-pkcs11.so
 	slotListIndex = 0
+	
+Note that the slot index is mapped from PIV to PKCS#11 as follows:
+
+p11| PIV
+---|---
+0  | 9a
+1  | 9e
+2  | 9c
+3  | 9d
+ 
 
 Check (use the default PIN)
 
@@ -103,5 +132,5 @@ Sign:
 - [Load and use Android code signing certificate](https://developers.yubico.com/PIV/Guides/Android_code_signing.html)
 - [Device setup](https://developers.yubico.com/PIV/Guides/Device_setup.html)
 - [Yubico PIV tool](https://developers.yubico.com/yubico-piv-tool/)
-- [https://developers.yubico.com/yubikey-piv-manager/PIN_and_Management_Key.html](PIN and Management Key)
+- (PIN and Management Key)[https://developers.yubico.com/yubikey-piv-manager/PIN_and_Management_Key.html]
 
