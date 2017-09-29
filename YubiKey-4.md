@@ -1,6 +1,6 @@
 # Yubikey 4
 
-The YubiKey supports the NIST Personal Identity Verification (PIV) card interface. See [PIV](PIV.md).
+The YubiKey supports the NIST Personal Identity Verification (PIV) card interface. See [PIV](PIV).
 
 ## Java
 
