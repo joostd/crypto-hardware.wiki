@@ -1,6 +1,6 @@
 # Yubikey 4
 
-The YubiKey supports the NIST Personal Identity Verification (PIV) card interface 
+The YubiKey supports the NIST Personal Identity Verification (PIV) card interface. See [PIV](PIV.md).
 
 ## Java
 
@@ -105,10 +105,10 @@ p11| PIV
 Check (use the default PIN)
 
 	$ keytool \
-	-providerClass sun.security.pkcs11.SunPKCS11 \
-	-providerArg pkcs11_java.cfg \
-	-keystore NONE -storetype PKCS11 \
-	-list
+		-providerClass sun.security.pkcs11.SunPKCS11 \
+		-providerArg pkcs11_java.cfg \
+		-keystore NONE -storetype PKCS11 \
+		-list
 	Enter keystore password:  
 	
 	Keystore type: PKCS11
@@ -122,15 +122,18 @@ Check (use the default PIN)
 Sign:
 
 	jarsigner -tsa http://timestamp.digicert.com \
-	-providerClass sun.security.pkcs11.SunPKCS11 \
-	-providerArg pkcs11_java.cfg \
-	-keystore NONE -storetype PKCS11 \
+		-providerClass sun.security.pkcs11.SunPKCS11 \
+		-providerArg pkcs11_java.cfg \
+		-keystore NONE -storetype PKCS11 \
 	hello.jar "Certificate for PIV Authentication"
 
-# Refs
+# Sources
 
-- [Load and use Android code signing certificate](https://developers.yubico.com/PIV/Guides/Android_code_signing.html)
-- [Device setup](https://developers.yubico.com/PIV/Guides/Device_setup.html)
-- [Yubico PIV tool](https://developers.yubico.com/yubico-piv-tool/)
-- (PIN and Management Key)[https://developers.yubico.com/yubikey-piv-manager/PIN_and_Management_Key.html]
-
+- [Load and use Android code signing certificate]
+  (https://developers.yubico.com/PIV/Guides/Android_code_signing.html)
+- [Device setup]
+  (https://developers.yubico.com/PIV/Guides/Device_setup.html)
+- [Yubico PIV tool]
+  (https://developers.yubico.com/yubico-piv-tool/)
+- [PIN and Management Key]
+  (https://developers.yubico.com/yubikey-piv-manager/PIN_and_Management_Key.html)
