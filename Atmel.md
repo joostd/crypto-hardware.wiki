@@ -18,7 +18,7 @@ Atmel (now Microchip) has a line of CryptoAuthentication™ devices
 
 ## Application Notes
 
-- [AN_8666 - High Level Security Models](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/doc8666.pdf)
+- [AN_8666 - High Level Security Models(https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/doc8666.pdf)
 - [AN 8843 - Generating Random Secrets](https://ww1.microchip.com/downloads/en/Appnotes/Atmel-8843-CryptoAuth-Generating-Random-Secrets-ApplicationNote.pdf)
 
 ## Software
@@ -43,5 +43,4 @@ Atmel (now Microchip) has a line of CryptoAuthentication™ devices
 
 ## Other resources
 
-[With over 15,000 topics on the TechForum, we know that this reorganization will take some time, and we appreciate your patience as we work to improve your experience.
 [ATECC508 Node Authentication Example Walk-through](https://forum.digikey.com/t/atecc508-node-authentication-example-walk-through/13131)](https://forum.digikey.com/t/atecc508-node-authentication-example-walk-through/13131/1)
