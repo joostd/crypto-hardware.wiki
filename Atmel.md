@@ -32,11 +32,10 @@ Atmel (now Microchip) has a line of CryptoAuthentication™ devices
 
 ## Security
 
-- [Black-Box Laser Fault Injection on a Secure Memory]
-(https://www.sstic.org/media/SSTIC2020/SSTIC-actes/blackbox_laser_fault_injection_on_a_secure_memory/SSTIC2020-Article-blackbox_laser_fault_injection_on_a_secure_memory-heriveaux.pdf)
-[blackhat slides](https://i.blackhat.com/USA-20/Thursday/us-20-Heriveaux-Black-Box-Laser-Fault-Injection-On-A-Secure-Memory.pdf)
-[blackhat video](https://youtu.be/MEU0mTccqNk)
-[Sitka](https://www.sstic.org/2020/presentation/blackbox_laser_fault_injection_on_a_secure_memory/)
+- [Black-Box Laser Fault Injection on a Secure Memory](https://www.sstic.org/media/SSTIC2020/SSTIC-actes/blackbox_laser_fault_injection_on_a_secure_memory/SSTIC2020-Article-blackbox_laser_fault_injection_on_a_secure_memory-heriveaux.pdf)
+  - Blackhat [slides](https://i.blackhat.com/USA-20/Thursday/us-20-Heriveaux-Black-Box-Laser-Fault-Injection-On-A-Secure-Memory.pdf)
+[video](https://youtu.be/MEU0mTccqNk)
+  - [SSTIC](https://www.sstic.org/2020/presentation/blackbox_laser_fault_injection_on_a_secure_memory/)
 
 - [Triple Exploit Chain with Laser Fault Injection on a Secure Element](https://ieeexplore.ieee.org/abstract/document/9933270)
 [slides](https://fdtc.deib.polimi.it/FDTC22/slides/FDTC2022-slides-1-2.pdf)
