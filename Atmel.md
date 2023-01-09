@@ -13,7 +13,7 @@ Atmel (now Microchip) has a line of CryptoAuthentication™ devices
 ## Data Sheets
 
 - [ATSHA204](http://ww1.microchip.com/downloads/en/devicedoc/Atmel-8740-CryptoAuth-ATSHA204-Datasheet.pdf)
-- [ATSHA204A](https://ww1.microchip.com/downloads/en/DeviceDoc/ATSHA204A-Data-Sheet-40002025A.pdf
+- [ATSHA204A](https://ww1.microchip.com/downloads/en/DeviceDoc/ATSHA204A-Data-Sheet-40002025A.pdf)
 - [ATECC508A](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005928A.pdf)
 
 ## Application Notes
@@ -43,4 +43,4 @@ Atmel (now Microchip) has a line of CryptoAuthentication™ devices
 
 ## Other resources
 
-[ATECC508 Node Authentication Example Walk-through](https://forum.digikey.com/t/atecc508-node-authentication-example-walk-through/13131)](https://forum.digikey.com/t/atecc508-node-authentication-example-walk-through/13131/1)
+[ATECC508 Node Authentication Example Walk-through](https://forum.digikey.com/t/atecc508-node-authentication-example-walk-through/13131)
