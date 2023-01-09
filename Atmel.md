@@ -9,6 +9,9 @@ Atmel (now Microchip) has a line of CryptoAuthentication™ devices
 
 - [AT88CK490/590](https://www.microchip.com/en-us/development-tool/AT88CK490) USB Dongles, with AT90USB1287 MCU and ATSHA204A, ATAES132A, ATECC108A/ATECC508A.
   - [User Guide](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8945-CryptoAuth-USB-Dongle-Demo-Eval-Kits-Hardware-UserGuide.pdf)
+- [SparkFun Cryptographic Co-Processor Breakout - ATECC508A (Qwiic)](https://www.sparkfun.com/products/15573)
+- [SparkFun Cryptographic Co-Processor Breakout - ATECC608A (Qwiic)](https://www.sparkfun.com/products/18077)
+- [Adafruit ATECC608 Breakout Board - STEMMA QT / Qwiic](https://www.adafruit.com/product/4314)
 
 ## Data Sheets
 
