@@ -243,5 +243,7 @@ print('Pulic Key = {0}, Privat key = {1}'.format(public_key, private_key))
 
 OPTIGA™ Trust M Software Framework
 
-- Docs: https://infineon.github.io/optiga-trust-m/
+- Docs: [https://infineon.github.io/optiga-trust-m/](https://infineon.github.io/optiga-trust-m/)
+including the [Solution Reference Manual](https://github.com/Infineon/optiga-trust-m/blob/develop/documents/OPTIGA_Trust_M_Solution_Reference_Manual_v3.50.pdf).
+- Wiki: [https://github.com/Infineon/optiga-trust-m/wiki/](https://github.com/Infineon/optiga-trust-m/wiki/)
 
